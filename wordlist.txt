@@ -669,7 +669,6 @@ affirm
 affirming
 affix
 affixed
-afflation
 afflatus
 afflict
 affluence
@@ -1779,7 +1778,6 @@ apartment
 apathetic
 apathy
 apatosaur
-apaulette
 aped
 apelles
 apeman
@@ -7683,6 +7681,7 @@ collocate
 collocation
 collogue
 colloid
+colloidal
 colloquial
 colloquium
 colloquy
@@ -10188,8 +10187,9 @@ diabetes
 diabetic
 diable
 diablerie
-diabolic
+diablo
 diabolical
+diabolo
 diacalpa
 diacritic
 diacritical
@@ -10339,8 +10339,6 @@ digraph
 digress
 digressive
 diis
-dijinn
-dijinni
 dike
 dilapidate
 dilapidated
@@ -10759,6 +10757,8 @@ dizzy
 dizzying
 dizzyingly
 djibouti
+djinn
+djinni
 dobson
 docent
 doces
@@ -10885,7 +10885,6 @@ donee
 donetsk
 dong
 dongle
-donjon
 donkey
 donned
 donner
@@ -12272,7 +12271,6 @@ epanodos
 eparch
 eparchy
 epaulet
-epaulette
 epauliere
 epee
 eperdu
@@ -14279,6 +14277,7 @@ foxtail
 foxy
 foyer
 fracas
+frack
 fractal
 fracture
 frag
@@ -15199,6 +15198,8 @@ glaive
 glam
 glamor
 glamour
+glamp
+glamping
 glance
 glances
 gland
@@ -17699,6 +17700,7 @@ imbrue
 imbue
 imbued
 imburse
+imipaling
 imipramine
 imitable
 imitate
@@ -19575,7 +19577,6 @@ kosmos
 koumiss
 kowhai
 kowtow
-kraft
 krakatau
 kraken
 kranke
@@ -20190,6 +20191,7 @@ lepore
 leporid
 leprosy
 leprous
+lepton
 lepus
 lerot
 lerret
@@ -21171,7 +21173,6 @@ magical
 magically
 magician
 magicicada
-magilp
 magistri
 magma
 magnanimity
@@ -24334,6 +24335,7 @@ offshoot
 offshore
 offside
 offstage
+offtrack
 ofmake
 often
 oftener
@@ -25194,6 +25196,7 @@ palmated
 palmately
 palmer
 palmetto
+palming
 palmiped
 palmist
 palms
@@ -26371,6 +26374,7 @@ piling
 pill
 pillage
 pillager
+pillaging
 pillar
 pillared
 pillarist
@@ -27855,7 +27859,6 @@ pulling
 pullman
 pullout
 pullover
-pullulate
 pulp
 pulped
 pulpiness
@@ -27910,7 +27913,9 @@ punt
 punter
 puny
 pupa
+pupae
 pupal
+pupate
 pupil
 pupilage
 pupillari
@@ -29895,6 +29900,7 @@ rotifera
 rotini
 rotisserie
 rotor
+rotorcraft
 rototill
 rotten
 rottenness
@@ -34764,6 +34770,7 @@ tangled
 tangling
 tangly
 tango
+tangoed
 tangram
 tangre
 tangy
@@ -34902,6 +34909,7 @@ tatty
 taught
 taunt
 taunting
+taupe
 taurotragus
 taurus
 taut
@@ -35800,6 +35808,7 @@ toes
 toffee
 tofu
 toga
+togaed
 together
 togged
 toggery

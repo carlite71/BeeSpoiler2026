@@ -415,6 +415,7 @@ adaptable
 adaptation
 adapted
 adapter
+adapting
 adaptive
 adaptivity
 adaptor
@@ -1903,7 +1904,6 @@ appetitive
 appetitus
 appetize
 appetizer
-appingit
 applaud
 applaudable
 applause
@@ -7598,6 +7598,8 @@ coho
 cohobate
 cohort
 coif
+coifed
+coiffed
 coiffeur
 coiffeuse
 coiffing
@@ -7793,6 +7795,7 @@ committee
 commixion
 commixtion
 commode
+commodified
 commodious
 commodity
 commodore
@@ -8989,7 +8992,6 @@ cumulus
 cunaxa
 cunctando
 cunctation
-cuneate
 cuniculus
 cunner
 cunnilingus
@@ -9722,7 +9724,6 @@ deice
 deiced
 deicide
 deictics
-deific
 deified
 deify
 deign
@@ -13466,6 +13467,7 @@ fidgety
 fiducial
 fidus
 fief
+fiefdom
 field
 fielded
 fielder
@@ -25102,6 +25104,7 @@ pageant
 pageboy
 pagellus
 paginal
+paginating
 pagination
 paging
 pagoda
@@ -25613,6 +25616,7 @@ patterer
 pattern
 patterned
 pattes
+patting
 patty
 patulous
 patwin
@@ -27842,7 +27846,6 @@ pujunan
 puka
 puke
 pukka
-puku
 pulasan
 pulchro
 pule
@@ -27924,6 +27927,7 @@ puppetry
 puppy
 puppyish
 puppyism
+puppylike
 purace
 purdah
 pure
@@ -34811,6 +34815,7 @@ tapenade
 taper
 tapered
 tapestry
+taping
 tapinois
 tapioca
 tapir
@@ -36855,6 +36860,7 @@ unabated
 unable
 unabused
 unaccented
+unacceptance
 unadapted
 unaddressed
 unadorned
@@ -37653,6 +37659,7 @@ upheave
 uphill
 uphoist
 uphold
+upkeep
 upland
 uplands
 uplift
@@ -37901,6 +37908,7 @@ vambrace
 vamoose
 vamose
 vamp
+vamping
 vampire
 vampirism
 vanadium
@@ -37925,6 +37933,7 @@ vape
 vapid
 vapidity
 vapidly
+vaping
 vapor
 vaporer
 vaporous

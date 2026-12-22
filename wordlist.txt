@@ -7655,6 +7655,7 @@ collarless
 collate
 collateral
 collation
+collator
 colleague
 collect
 collectanea
@@ -8007,6 +8008,7 @@ conjure
 conjurer
 conjuror
 conk
+conked
 connaraceae
 connarus
 connect
@@ -8935,6 +8937,7 @@ cuboid
 cuckold
 cuckoldom
 cuckoo
+cuckooed
 cuculidae
 cuculus
 cucumber
@@ -16517,6 +16520,7 @@ healthless
 healthy
 heap
 heaped
+heaping
 heaps
 hear
 heard
@@ -16700,6 +16704,7 @@ henhearted
 henhussy
 henna
 hennaed
+hennaing
 henpecked
 henroost
 henry
@@ -19527,7 +19532,6 @@ knock
 knockdown
 knocked
 knocker
-knockkneed
 knockout
 knocks
 knoll
@@ -23744,6 +23748,7 @@ nobly
 nobody
 nocens
 nock
+nocked
 nocturne
 nocuisse
 nocuous
@@ -23898,7 +23903,6 @@ noon
 noonday
 nooscopic
 noose
-nootka
 nope
 norfolk
 nori
@@ -25206,6 +25210,7 @@ palmy
 palmyra
 palometa
 palomino
+palooka
 palp
 palpability
 palpable
@@ -25272,7 +25277,6 @@ panorama
 pansophy
 pansy
 pant
-pantaloon
 pantaloons
 pantheon
 panther
@@ -26861,7 +26865,6 @@ pokey
 pokomo
 polack
 polacre
-polak
 poland
 polanisia
 polar
@@ -26887,7 +26890,6 @@ politic
 political
 politics
 polity
-polk
 polka
 poll
 pollack
@@ -35901,6 +35903,7 @@ tonue
 tony
 took
 tool
+toolbar
 toolbox
 tooling
 toolkit
@@ -36071,7 +36074,6 @@ tower
 towhee
 towhelp
 towing
-towith
 towline
 town
 townhome
@@ -36994,6 +36996,7 @@ unclouded
 unclubbable
 unclutch
 uncock
+uncocked
 uncoerced
 uncoffind
 uncoil
@@ -37087,6 +37090,7 @@ undimmed
 undisguised
 undivided
 undo
+undock
 undocked
 undoing
 undone
